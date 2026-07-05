@@ -1,0 +1,66 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#e6e6e6;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.card{
+    width:350px;
+    background:white;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,.3);
+    overflow:hidden;
+    text-align:center;
+}
+
+.header{
+    background:#010205;
+    color:white;
+    padding:20px;
+}
+
+.logo{
+    width:60px;
+    height:60px;
+}
+
+.profile{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    border:5px solid white;
+    margin-top:-40px;
+    object-fit:cover;
+    background:white;
+}
+
+h3{
+    margin-top:15px;
+    font-size:24px;
+}
+
+.job{
+    color:#007BFF;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.info{
+    text-align:left;
+    padding:0 30px;
+    line-height:35px;
+}
+
+.qr{
+    width:90px;
+    margin:20px auto;
+}
